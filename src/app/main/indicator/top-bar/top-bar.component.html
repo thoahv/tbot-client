@@ -1,0 +1,21 @@
+<div class="row">
+  <div class="form form-inline">
+    <!-- Chọn cặp coin -->
+    <select [(ngModel)]="selectedPair" class="form-control">
+      <option *ngFor="let pair of pairs" [value]="pair">{{ pair }}</option>
+    </select>
+
+    <!-- Chọn timeframe -->
+    <select [(ngModel)]="selectedTimeframe" class="form-control">
+      <option *ngFor="let tf of timeframes" [value]="tf">{{ tf }}</option>
+    </select>
+
+    <!-- Indicator -->
+    <button class="btn btn-primary mr-1 mt-1">+ Indicator</button>
+
+    <!-- Search -->
+    <input type="text" placeholder="Search symbol..." [(ngModel)]="searchText"
+      class="form-control" />
+  </div>
+
+</div>
